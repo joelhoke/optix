@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "title": "Prism study",
+  "layers": [
+    {
+      "text": "OPTIX",
+      "font": "Sans",
+      "asset": null,
+      "align": "center",
+      "spacing": 1,
+      "visible": true,
+      "kind": "sphere",
+      "x": 0,
+      "y": 0,
+      "scale": 0.76,
+      "rotation": 0,
+      "motion": "Fixed",
+      "amount": 24,
+      "cycles": 1,
+      "beats": 4,
+      "reverse": false,
+      "animate": true,
+      "inside": 1,
+      "insideDir": 0
+    }
+  ],
+  "selected": 0,
+  "ratio": "4:3",
+  "duration": 6,
+  "seed": 1481,
+  "palette": {
+    "name": "Prism",
+    "angle": 15,
+    "stops": [
+      {
+        "hex": "#11124b",
+        "at": 0,
+        "weight": 22.5
+      },
+      {
+        "hex": "#5358ec",
+        "at": 33,
+        "weight": 22.5
+      },
+      {
+        "hex": "#fc681d",
+        "at": 63,
+        "weight": 10
+      },
+      {
+        "hex": "#95e4cb",
+        "at": 67,
+        "weight": 22.5
+      },
+      {
+        "hex": "#eef2c1",
+        "at": 100,
+        "weight": 22.5
+      }
+    ]
+  },
+  "scatter": 15,
+  "grain": 2.7,
+  "contrast": 64,
+  "interaction": 65,
+  "outside": 1,
+  "outsideDir": 4
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "title": "Flight",
+  "kind": "flight",
+  "text": "OPTIX",
+  "font": "Sans",
+  "asset": null,
+  "ratio": "4:3",
+  "duration": 6,
+  "seed": 1481,
+  "palette": {
+    "name": "Tidal",
+    "angle": 115,
+    "stops": [
+      {
+        "hex": "#101a32",
+        "at": 0,
+        "weight": 1
+      },
+      {
+        "hex": "#297d91",
+        "at": 33,
+        "weight": 1
+      },
+      {
+        "hex": "#a5d6c5",
+        "at": 67,
+        "weight": 1
+      },
+      {
+        "hex": "#e9e0a3",
+        "at": 100,
+        "weight": 1
+      }
+    ]
+  },
+  "scatter": 18,
+  "grain": 3.4,
+  "contrast": 68,
+  "interaction": 65,
+  "inside": 1,
+  "outside": 1,
+  "insideDir": 0,
+  "outsideDir": 4,
+  "x": 0,
+  "y": 0,
+  "scale": 0.79,
+  "rotation": 0,
+  "motion": "Drift",
+  "amount": 24,
+  "cycles": 2,
+  "reverse": false,
+  "animate": true
+}

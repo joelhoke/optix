@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "title": "Swim",
+  "layers": [
+    {
+      "text": "OPTIX",
+      "font": "Sans",
+      "asset": null,
+      "align": "center",
+      "spacing": 1,
+      "visible": true,
+      "kind": "swim",
+      "x": 0,
+      "y": 0,
+      "scale": 0.79,
+      "rotation": 0,
+      "motion": "Drift",
+      "amount": 17,
+      "cycles": 1,
+      "beats": 5,
+      "reverse": false,
+      "animate": true,
+      "inside": 1,
+      "insideDir": 0
+    }
+  ],
+  "selected": 0,
+  "ratio": "4:3",
+  "duration": 6,
+  "seed": 1481,
+  "palette": {
+    "name": "Electric",
+    "angle": 15,
+    "stops": [
+      {
+        "hex": "#11124b",
+        "at": 0,
+        "weight": 1
+      },
+      {
+        "hex": "#5358ec",
+        "at": 33,
+        "weight": 1
+      },
+      {
+        "hex": "#95e4cb",
+        "at": 67,
+        "weight": 1
+      },
+      {
+        "hex": "#eef2c1",
+        "at": 100,
+        "weight": 1
+      }
+    ]
+  },
+  "scatter": 14,
+  "grain": 3.1,
+  "contrast": 72,
+  "interaction": 65,
+  "outside": 1,
+  "outsideDir": 4
+}
